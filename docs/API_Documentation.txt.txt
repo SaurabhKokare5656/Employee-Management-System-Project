@@ -1,0 +1,85 @@
+=========================================
+Employee Task Management System API
+=========================================
+
+Base URL
+http://localhost:8080
+
+=========================================
+AUTH APIs
+=========================================
+
+1. Employee Registration
+POST /signup
+
+2. Employee Login
+POST /login
+
+=========================================
+EMPLOYEE APIs
+=========================================
+
+3. View Assigned Tasks
+GET /viewTask/{employeeId}
+
+4. Update Task Status
+PUT /updateTaskStatus
+
+5. Send Message to Admin
+POST /sendMessage
+
+6. View My Messages
+GET /myMessages/{employeeId}
+
+7. Employee Dashboard
+GET /employeeDashboard/{employeeId}
+
+=========================================
+ADMIN APIs
+=========================================
+
+8. Assign Task
+POST /assignTask
+
+9. View Employees
+GET /employees
+
+10. View All Tasks
+GET /allTask
+
+11. Admin Dashboard
+GET /adminDashboard
+
+12. Task Summary
+GET /taskSummary
+
+13. Pending Tasks
+GET /pendingTask
+
+14. Completed Tasks
+GET /completedTask
+
+15. Contact Messages
+GET /contactMessages
+
+16. Reply Message
+PUT /replyMessage
+
+=========================================
+Authentication
+
+Authorization:
+Bearer <JWT_TOKEN>
+
+=========================================
+Database
+
+PostgreSQL
+
+=========================================
+Technology
+
+Frontend : ReactJS
+Backend : Spring Boot
+Database : PostgreSQL
+Authentication : JWT
